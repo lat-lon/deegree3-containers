@@ -1,6 +1,6 @@
 FROM alpine:3.24 AS builder
 
-ARG DEEGREE_VERSION=3.6.16
+ARG DEEGREE_VERSION=3.6.17
 
 USER root
 
